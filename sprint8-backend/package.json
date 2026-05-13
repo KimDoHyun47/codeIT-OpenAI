@@ -1,0 +1,19 @@
+{
+  "name": "sprint8-llm",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.0",
+    "express": "^4.18.0",
+    "mongoose": "^7.8.9",
+    "openai": "^4.0.0",
+    "uuid": "^9.0.1"
+  },
+  "optionalDependencies": {
+    "ioredis": "^5.0.0"
+  }
+}
